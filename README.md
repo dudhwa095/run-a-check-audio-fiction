@@ -1,6 +1,6 @@
 # "Run a check": a review skill for audio fiction
 
-This folder is a shareable copy of a review tool built with Claude for *Generative Magic*, an audio-first fantasy series on Pocket FM ([listen here](https://pocketfm.com/show/7e41a23429dd49ed31acd6cdf7aaf0885982df1c)). Episodes are written as prose and narrated by a single text-to-speech (TTS) voice. Personal details of the original setup (accounts, repository, pull requests, branches, version numbers) have been removed, and the parts you need to change are marked with placeholders like `{{AUTHOR}}`. The series' own story bible isn't included; blank templates for each document are.
+This folder is a shareable copy of a review tool built with Claude for *Generative Magic*, an audio-first fantasy series on Pocket FM ([listen here](https://pocketfm.com/show/75bdac6b69d600c3ce6de2bddc3cf87f134d7bd7)). Episodes are written as prose and narrated by a single text-to-speech (TTS) voice. Personal details of the original setup (accounts, repository, pull requests, branches, version numbers) have been removed, and the parts you need to change are marked with placeholders like `{{AUTHOR}}`. The series' own story bible isn't included; blank templates for each document are.
 
 You don't need to know much about AI to use it. The easiest route is the next section.
 
